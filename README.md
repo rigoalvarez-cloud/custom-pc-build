@@ -4,6 +4,11 @@ A hands-on desktop PC assembly and Windows 11 deployment project demonstrating h
 
 **Project status:** Initial build operational. Windows updates and final cooling/display upgrades remain pending.
 
+
+![Powered-on Frieren-themed PC build](images/07-powered-on-build.jpg)
+
+*Completed initial hardware assembly at first power-on.*
+
 ## Hardware
 
 | Component | Specification |
@@ -31,6 +36,28 @@ Exact GPU and PSU model numbers, RAM capacity, and cooler variant will be added 
 7. Installed the M.2 SSD using the motherboard's retention mechanism and thermal pads.
 8. Installed the graphics card in the primary PCIe x16 slot, secured its rear bracket, and adjusted the anti-sag support.
 9. Checked connector seating, cooling clearances, and cable routing before first power-on.
+
+## Build gallery
+
+### Hardware assembly
+
+| CPU and socket | CPU and memory | Liquid cooling and motherboard wiring |
+| --- | --- | --- |
+| ![Ryzen CPU seated in AM5 socket](images/01-cpu-and-socket.jpg) | ![CPU and DDR5 memory installed](images/02-cpu-and-memory.jpg) | ![Liquid cooler and routed motherboard cables](images/03-aio-and-front-cabling.jpg) |
+
+### Cable management and expansion hardware
+
+| Rear cable routing | Power supply installation | Graphics card installation |
+| --- | --- | --- |
+| ![Cables secured behind the motherboard tray](images/04-rear-cable-management.jpg) | ![Mounted MSI modular power supply](images/05-power-supply-installation.jpg) | ![Graphics card seated in the primary PCIe slot](images/06-graphics-card-installation.jpg) |
+
+### Initial system validation
+
+| First POST | Windows deployment | Driver verification |
+| --- | --- | --- |
+| ![First successful boot into UEFI](images/08-first-post.jpg) | ![Windows 11 installation in progress](images/09-windows-installation.jpg) | ![Device Manager after driver installation](images/10-driver-verification.jpg) |
+
+*Photographs have been cropped and identification codes redacted for privacy. Image metadata has been removed.*
 
 ## UEFI configuration and OS deployment
 
